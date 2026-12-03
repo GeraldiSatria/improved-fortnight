@@ -1,0 +1,51 @@
+
+/* V21 SPACE — cosmic observatory design, individual to this domain. */
+:root {--space-void:#040819;--space-navy:#0a1534;--space-violet:#a277ff;--space-cyan:#61d9ff;--space-gold:#ffda8e;--space-line:#5577b483}
+body.v21-space {color:#eaf2ff; background:
+  radial-gradient(ellipse 65% 44% at 0% 0%, #2936a057 0, transparent 76%),
+  radial-gradient(ellipse 40% 27% at 100% 6%, #8024bd3c 0, transparent 82%),
+  radial-gradient(ellipse 40% 44% at 75% 58%, #004f9455 0, transparent 87%),
+  radial-gradient(1px 1px at 6% 12%, #ffffff66 99%, transparent),
+  radial-gradient(1px 1px at 76% 18%, #ffffff55 99%, transparent),
+  radial-gradient(2px 2px at 64% 74%, #ffffff44 99%, transparent),
+  #040819; background-attachment:fixed}
+.v21-space .site-header,.v21-space .site-header.scrolled {background:linear-gradient(110deg,#050c20f2,#11113ded 53%,#090d25f4);border-bottom:1px solid #bb94ff50;box-shadow:0 12px 35px #030415af}
+.v21-space .site-header .brand {display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.v21-space .site-header .brand::after{content:'SPACE';font:900 12px/1.1 system-ui,sans-serif;letter-spacing:.21em;background:linear-gradient(135deg,#fff7cf,#e5be72,#caa4ff);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 22px #9d83ff55}
+.v21-space .desktop-nav .nav-link{border-radius:30px;margin:0 1px;transition:all .2s ease}
+.v21-space .desktop-nav .nav-link:hover,.v21-space .desktop-nav .nav-link.active{background:linear-gradient(90deg,#263e90b6,#49227b94);border:1px solid #6c84b873;color:#ffe6b2;box-shadow:0 0 15px #7256d45e}
+.v21-space .btn.btn-primary,.v21-space .btn-primary{background:linear-gradient(135deg,#b48b35 0,#fff0af 32%,#e8b85f 68%,#ad752f 100%);border:1px solid #ffe7a9;color:#11112a;box-shadow:0 6px 24px #efb73c42,inset 0 2px 3px #fff8ce90}
+.v21-space .btn.btn-outline,.v21-space .btn-soft{background:linear-gradient(110deg,#101d4be8,#271753dd);border:1px solid #73caff86;box-shadow:0 6px 20px #0006,0 0 20px #4f74e020;color:#f6f6ff}
+.v21-space .btn,.v21-space button{transition:transform .24s ease,box-shadow .24s ease,filter .24s ease}
+@media(hover:hover){.v21-space .btn:hover,.v21-space .v21-head-actions a:hover{transform:translateY(-3px);filter:brightness(1.11);box-shadow:0 12px 28px #5b86ff60}}
+.v21-space .v21-banner-section{padding:18px 0 0}
+.v21-space .v21-banner-section .shell{max-width:1370px}
+.v21-space .v21-page-banner{border:1px solid #bfa4f97d;box-shadow:0 0 0 1px #ffe4a43b,0 16px 60px #02060d,0 0 36px #6e38c34a;border-radius:20px}
+.v21-space .v21-head-actions{position:relative;max-width:900px;z-index:1;margin:-7px auto 0;padding:15px;background:linear-gradient(110deg,#09142be8,#211142ee,#071b36f0);border:1px solid #8778b169;border-radius:0 0 24px 24px;box-shadow:0 12px 30px #02040c88}
+.v21-space .v21-head-actions a:first-child{background:linear-gradient(110deg,#104d91,#56b5ff 50%,#b4eaff);color:#071329;box-shadow:inset 0 1px 1px #ffffffab,0 3px 25px #349cf754}
+.v21-space .v21-head-actions a:last-child{background:linear-gradient(115deg,#a8772f,#ffdf91 50%,#fff2c0);color:#211727;box-shadow:inset 0 1px 1px #ffffffad,0 3px 25px #f5c4604a}
+/* Four orbital route cards are real internal links, not decorative duplicates. */
+.space-flightdeck{max-width:1280px;margin:30px auto 12px;padding:18px 22px 22px;border-radius:28px;border:1px solid #8767cb80;background:radial-gradient(circle at 50% -35%,#6a53ff38,transparent 61%),linear-gradient(126deg,#07152dda,#16102bfb 53%,#061e33ec);box-shadow:inset 0 1px 0 #ecd9ff17,0 22px 55px #0006}
+.space-flightdeck-title{display:flex;gap:12px;align-items:center;justify-content:center;padding-bottom:17px;color:#cab6fd;font-weight:800;font-size:10px;letter-spacing:.22em;text-transform:uppercase}
+.space-flightdeck-title strong{font-size:14px;letter-spacing:.06em;color:#ffe6ae;text-transform:none}
+.space-orbit-dot{width:8px;height:8px;display:inline-block;border-radius:50%;background:#63d9ff;box-shadow:0 0 15px #7ce8ff,0 0 27px #674fff}
+.space-flight-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.space-flight{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:99px;text-decoration:none;border:1px solid #7585cf8c;border-radius:20px;background:linear-gradient(139deg,#142250f0,#151031c9);box-shadow:0 9px 20px #0005,inset 0 1px #ddf4ff12;transition:transform .25s,box-shadow .25s,border-color .25s}
+.space-flight::before{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,#fff7 50%,transparent 65%);transform:translateX(-150%);transition:transform .7s;pointer-events:none}
+.space-flight-icon{display:grid;place-items:center;width:36px;height:36px;color:#ffdf9d;font-size:23px;text-shadow:0 0 16px #fad060}
+.space-flight strong{color:#fff1c4;font-size:14px;line-height:1.3}.space-flight small{font-size:11px;color:#c4c6eb}
+@media(hover:hover){.space-flight:hover{border-color:#d3bdfd;transform:translateY(-4px);box-shadow:0 0 25px #7651cd80}.space-flight:hover::before{transform:translateX(140%)}}
+.v21-space .hero{padding:30px 0 20px;background:radial-gradient(ellipse at 50% 25%,#49227e35,transparent 70%)}
+.v21-space .hero-grid{max-width:1000px}.v21-space .hero h1,.v21-space .page-hero h1{font-size:clamp(29px,3.4vw,48px);line-height:1.18;color:#fff5d9;text-shadow:0 2px 23px #8c6afa72}
+.v21-space .page-hero{background:linear-gradient(90deg,#0b1c3b44,transparent,#21113a55)}
+.v21-space .article-body,.v21-space .content-card,.v21-space .feature-card,.v21-space .quick-card,.v21-space .faq-item,.v21-space .toc,.v21-space .notice,.v21-space .rtp-game{border:1px solid #6657ae7a;background:linear-gradient(155deg,#141e43ec 0,#101327ee 60%,#141334ed 100%);box-shadow:0 16px 47px #0006, inset 0 1px 0 #fff1d00f;border-radius:24px}
+.v21-space .article-body h2,.v21-space .article-body h3,.v21-space .section-head h2{background:linear-gradient(90deg,#fff8dc,#ffd478 49%,#cea7ff 100%);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.v21-space .article-body p{line-height:1.85;max-width:82ch}.v21-space .article-body a{color:#8fceff;text-decoration-thickness:1px;text-underline-offset:3px}
+.v21-space .site-footer,.v21-space .mobile-menu,.v21-space .bottom-nav{background:linear-gradient(160deg,#060d22f8,#140c2bed);border-top:1px solid #8c71c162}
+.v21-space[data-space-section='akses'] .page-hero{background:radial-gradient(ellipse at 80% 0%,#226eca31,transparent 62%)}
+.v21-space[data-space-section='unduh'] .page-hero{background:radial-gradient(ellipse at 75% 20%,#13759f31,transparent 65%)}
+.v21-space[data-space-section='faq'] .page-hero{background:radial-gradient(ellipse at 20% 20%,#754fa230,transparent 65%)}
+.v21-space[data-space-section='rtp'] .page-hero{background:radial-gradient(ellipse at 80% 20%,#179ac13b,transparent 65%)}
+.v21-space[data-space-section='privacy-policy'] .page-hero{background:radial-gradient(ellipse at 75% 20%,#186a9939,transparent 65%)}
+@media(max-width:800px){.space-flight-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.space-flightdeck{margin:20px 10px 8px}.v21-space .v21-page-banner{border-radius:8px}.v21-space .v21-head-actions{max-width:96%;margin:0 auto}}
+@media(max-width:480px){.space-flightdeck{padding:12px;border-radius:18px}.space-flightdeck-title{flex-wrap:wrap;gap:7px;padding-bottom:12px;font-size:9px}.space-flight{min-height:88px;padding:8px 4px}.space-flight strong{font-size:12px}.space-flight small{font-size:10px}.v21-space .v21-banner-section{padding-top:0}.v21-space .v21-page-banner{border:0;border-radius:0}.v21-space .hero h1,.v21-space .page-hero h1{font-size:clamp(26px,8vw,34px)}}

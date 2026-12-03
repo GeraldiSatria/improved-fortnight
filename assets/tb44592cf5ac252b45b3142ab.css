@@ -1,0 +1,31 @@
+/* A16 visual identity: deliberate custom layout per domain */
+:root{--bg:#050f27;--bg-2:#050f27;--surface:#101c28;--surface-2:#0b1727;--surface-3:#17243a;--text:#fcfbff;--muted:#b4c6da;--line:#55c9ff44;--gold:#55c9ff;--pink:#55c9ff;--purple:#55c9ff;--cyan:#55c9ff;--blue:#55c9ff;--grad:linear-gradient(125deg,#55c9ff,#f8edd0 55%,#55c9ff);--grad-soft:linear-gradient(150deg,#050f27,#222b38);--shadow:0 20px 55px #0009;color-scheme:dark}
+body{background:radial-gradient(ellipse at 5% 4%,#55c9ff25,transparent 35%),radial-gradient(ellipse at 92% 39%,#55c9ff16,transparent 38%),#050f27;color:#fff}
+.site-header,.site-header.scrolled{background:#07101ef4;border-color:#55c9ff55;backdrop-filter:blur(18px)}
+.nav-link,.mobile-link,.breadcrumb,.breadcrumb a{color:#d9e3ee}.nav-link.active,.mobile-link.active{color:#55c9ff;background:#55c9ff15;box-shadow:inset 0 -2px #55c9ff}
+.hero h1,.page-hero h1,.article-body h2,.article-body h3,.panel-title,.rtp-heading h2,.faq-question{color:#fff3de}
+.hero-lead,.page-hero p,.article-body p,.article-body li,.content-card ul,.cta p,.faq-answer p,.footer-grid p,.footer-grid a:not(.footer-brand),.footer-bottom{color:#cad4e4}
+.eyebrow,.kicker,.hero-points span,.rtp-badge{color:#e8f7ff;background:#55c9ff1b;border-color:#55c9ff55}
+.btn-primary{background:var(--grad);border-color:#55c9ff;color:#111525;box-shadow:0 5px 28px #55c9ff50;font-weight:900}.btn-outline,.btn-soft{color:#e8f7ff;background:linear-gradient(120deg,#111c30,#0d1223);border-color:#55c9ff9a}
+.hero-panel,.feature-card,.content-card,.quick-card,.step-card,.info-card,.faq-item,.notice,.stat,.toc,.rtp-game,.rtp-stat{background:linear-gradient(130deg,#172132ed,#070d1ddf);border-color:#55c9ff47;box-shadow:0 13px 36px #0006}
+.quick-icon,.feature-icon,.step-icon{color:#55c9ff;background:#55c9ff16;border-color:#55c9ff55}.quick-card:hover,.faq-question:hover{background:#55c9ff21;border-color:#55c9ff9a;color:white}.arrow,.faq-question span:last-child,.rtp-value-line strong{color:#55c9ff}
+.article-body a,.rtp-footnote a,.a16-support,.toc a,.rtp-provider{color:#55c9ff}
+.cta{background:radial-gradient(circle at 90% 0%,#55c9ff2e,transparent 54%),linear-gradient(120deg,#142339,#080e20);border-color:#55c9ff77}
+.site-footer,.bottom-nav{background:#050b15f4;border-color:#55c9ff55}.bottom-nav>a,.bottom-nav .bottom-main{color:#e8f7ff}.bottom-main span{background:#122438;border-color:#55c9ff88;color:#e8f7ff}.bottom-main i{background:var(--grad)}
+.mobile-menu{background:#061424;border-color:#55c9ff55}.menu-toggle,.menu-close{background:#112239;color:#e8f7ff;border-color:#55c9ff66}
+.a16-page-banner{display:block;width:100%;height:auto;border:0;box-shadow:0 25px 60px #0009;object-fit:cover}
+.a16-banner-section{padding:14px 0 24px}.a16-banner-section .shell{max-width:1400px}
+.rtp-summary,.rtp-note{background:#0e1f2f;color:#e4f0f0;border-color:#55c9ff6e}.rtp-field input{background:#13223c;color:white;border-color:#55c9ff66}
+.rtp-meter{background:#11253c}.rtp-meter-fill{background:linear-gradient(90deg,#55c9ff,#ffcf61)}
+.brand img{object-fit:contain}.hero-logo{object-fit:contain}
+@media(max-width:700px){.a16-banner-section{padding:12px 0 18px}.hero h1,.page-hero h1{font-size:clamp(28px,7.6vw,43px)}.brand img{width:116px;height:auto}.a16-page-banner{min-height:170px;object-fit:cover}}
+
+/* SPIN: asymmetrical control deck and angled image edge */
+.hero{background:radial-gradient(circle at 85% 12%,#1476ef42,transparent 40%),linear-gradient(115deg,#060e26,#0a1741 50%,#06142a);overflow:hidden;position:relative}
+.hero:before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(130deg,transparent 0 120px,#55c9ff08 122px 123px);pointer-events:none}
+.hero-grid{grid-template-columns:minmax(0,1.4fr) minmax(290px,.65fr);gap:42px;align-items:center;min-height:490px}.hero-grid>div:first-child{position:relative;z-index:2}
+.hero h1{max-width:760px;font-weight:900;font-size:clamp(35px,4.3vw,64px);line-height:1.1}.hero-panel{border-left:3px solid #55c9ff;border-radius:5px 30px 5px 30px;transform:translateY(14px)}
+.hero-points{gap:9px}.hero-points span{border-radius:100px}.quick-card{border-radius:9px 25px 9px 25px}
+.a16-banner-section .shell{max-width:none;padding:0}.a16-banner-section{padding:0 0 25px}.a16-page-banner{border-radius:0;clip-path:polygon(0 0,100% 0,100% 93%,88% 100%,0 100%)}
+.feature-grid .feature-card:nth-child(even){transform:translateY(12px)}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr;min-height:unset}.hero-panel{transform:none}.feature-grid .feature-card:nth-child(even){transform:none}}
